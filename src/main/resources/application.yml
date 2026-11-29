@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ctms
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/ctms}
+    username: ${DB_USER:ctms_user}
+    password: ${DB_PASS:ctms_pass}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  flyway:
+    enabled: true
