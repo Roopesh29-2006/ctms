@@ -1,3 +1,4 @@
+
 services:
   db:
     image: postgis/postgis:16-3.4
@@ -25,6 +26,8 @@ services:
       DB_URL: jdbc:postgresql://db:5432/ctms
       DB_USER: ctms_user
       DB_PASS: ctms_pass
+      JWT_SECRET: 5deba5091bfabad964c238273e09d7ca9deaf8a33016926c5b45b314809085ed
+      CORS_ALLOWED_ORIGINS: http://localhost:5173
     depends_on:
       db:
         condition: service_healthy
