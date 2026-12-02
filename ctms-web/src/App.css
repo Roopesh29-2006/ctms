@@ -9,6 +9,12 @@ body {
   color: #1e293b;
 }
 
+h1,
+h2,
+h3 {
+  color: #1e293b;
+}
+
 .container {
   max-width: 960px;
   margin: 0 auto;
@@ -20,6 +26,58 @@ body {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 24px;
+}
+
+.account-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-panel {
+  max-width: 440px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.auth-panel > p {
+  margin-top: 8px;
+  color: #64748b;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.auth-form button {
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
 }
 
 .back-btn {
@@ -84,6 +142,15 @@ body {
 @media (max-width: 720px) {
   .split-grid {
     grid-template-columns: 1fr;
+  }
+
+  .header,
+  .account-actions {
+    align-items: flex-start;
+  }
+
+  .account-actions {
+    flex-direction: column;
   }
 }
 
